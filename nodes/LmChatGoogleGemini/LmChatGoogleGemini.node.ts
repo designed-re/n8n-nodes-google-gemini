@@ -73,7 +73,7 @@ export class LmChatGoogleGemini implements INodeType {
 		outputNames: ['Model'],
 		credentials: [
 			{
-				name: 'googlePalmApi',
+				name: 'intrvlsGooglePalmApi',
 				required: true,
 			},
 		],
@@ -401,7 +401,7 @@ export class LmChatGoogleGemini implements INodeType {
 	};
 
 	async supplyData(this: ISupplyDataFunctions, itemIndex: number): Promise<SupplyData> {
-		const credentials = await this.getCredentials('googlePalmApi');
+		const credentials = await this.getCredentials('intrvlsGooglePalmApi');
 
 		const modelName = this.getNodeParameter('modelName', itemIndex) as string;
 
