@@ -31,6 +31,21 @@ installation and wired to the port instead of the upstream LangChain package.
   `HarmCategory` / `HarmBlockThreshold` enums.
 - Uses its own `intrvlsGooglePalmApi` credential (API key + host), separate from n8n's built-in `googlePalmApi`.
 
+## Google Gemini Decision node
+
+A regular node for [`gemini-decision-2`](https://ai.google.dev/gemini-api/docs/decisions-api) (and `gemini-decision-1`).
+Instead of generating text, these models answer fixed questions about text, images, audio, video or PDFs with calibrated
+probabilities. They don't work with the chat model node.
+
+| Question type | Answer                                               | Example expression                              |
+| ------------- | ---------------------------------------------------- | ----------------------------------------------- |
+| Yes / No      | `noul` (probability of yes, 0 to 1), `confidence`    | `{{ $json.answers.is_damaged.noul > 0.9 }}`     |
+| Choice        | `choice`, `probabilities`, `confidence`              | `{{ $json.answers.department.choice }}`         |
+| Score         | `score`, `probabilities`, `legend`, `confidence`     | `{{ $json.answers.severity.score }}`            |
+
+Files are sent inline. For large files, upload them to the Gemini Files API and pass the file URI as a URL. The Decisions API
+is a preview, so Google may still change it.
+
 ## Installation
 
 In n8n: **Settings → Community Nodes → Install**, then enter `@redesigned/n8n-nodes-google-gemini`.
