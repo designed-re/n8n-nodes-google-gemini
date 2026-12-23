@@ -6,7 +6,7 @@ import type {
 } from 'n8n-workflow';
 
 export class GooglePalmApi implements ICredentialType {
-	name = 'googlePalmApi';
+	name = 'intrvlsGooglePalmApi';
 
 	displayName = 'Google Gemini(PaLM) Api';
 

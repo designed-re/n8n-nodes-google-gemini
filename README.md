@@ -26,7 +26,7 @@ installation and wired to the port instead of the upstream LangChain package.
   maximum retries, and JSON-only output.
 - **Safety settings** (`fixedCollection`): per-`HarmCategory` block thresholds, mapped to `@google/genai`'s
   `HarmCategory` / `HarmBlockThreshold` enums.
-- Uses the standard `googlePalmApi` credential (API key + host).
+- Uses its own `intrvlsGooglePalmApi` credential (API key + host), separate from n8n's built-in `googlePalmApi`.
 
 ## Installation
 
@@ -52,7 +52,7 @@ The compiled `dist/credentials` and `dist/nodes` entries are referenced from the
 
 ## Credentials
 
-Create a **Google Gemini(PaLM) Api** (`googlePalmApi`) credential:
+Create a **Google Gemini(PaLM) Api** (`intrvlsGooglePalmApi`) credential:
 
 | Field   | Description                                                              |
 | ------- | ------------------------------------------------------------------------ |
