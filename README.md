@@ -1,6 +1,9 @@
-# @intrvls/n8n-nodes-google-gemini
+# @redesigned/n8n-nodes-google-gemini
 
-[![npm version](https://img.shields.io/npm/v/@intrvls/n8n-nodes-google-gemini.svg)](https://www.npmjs.com/package/@intrvls/n8n-nodes-google-gemini)
+[![npm version](https://img.shields.io/npm/v/@redesigned/n8n-nodes-google-gemini.svg)](https://www.npmjs.com/package/@redesigned/n8n-nodes-google-gemini)
+
+> Unofficial fork of [`@intrvls/n8n-nodes-google-gemini`](https://github.com/intrvls/n8n-nodes-google-gemini) by Ervin Chai.
+> The credential is renamed to `intrvlsGooglePalmApi` so it no longer clashes with n8n's built-in `googlePalmApi`.
 
 An n8n community node that exposes a **Google Gemini Chat Model** as an AI Language Model sub-node, built on
 [`@intrvls/langchain-google-genai`](https://www.npmjs.com/package/@intrvls/langchain-google-genai) — the standalone port of
@@ -30,7 +33,7 @@ installation and wired to the port instead of the upstream LangChain package.
 
 ## Installation
 
-In n8n: **Settings → Community Nodes → Install**, then enter `@intrvls/n8n-nodes-google-gemini`.
+In n8n: **Settings → Community Nodes → Install**, then enter `@redesigned/n8n-nodes-google-gemini`.
 
 ## Compatibility
 
@@ -63,10 +66,11 @@ The credential authenticates by appending `?key=<apiKey>` and is tested against 
 
 ## Links
 
-- Repository: <https://github.com/intrvls/n8n-nodes-google-gemini>
-- Issues: <https://github.com/intrvls/n8n-nodes-google-gemini/issues>
+- Repository: <https://github.com/designed-re/n8n-nodes-google-gemini>
+- Issues: <https://github.com/designed-re/n8n-nodes-google-gemini/issues>
+- Original project: <https://github.com/intrvls/n8n-nodes-google-gemini>
 - Underlying library: <https://www.npmjs.com/package/@intrvls/langchain-google-genai>
 
 ## License
 
-MIT
+MIT — see [LICENSE](LICENSE). Original work by Ervin Chai.
